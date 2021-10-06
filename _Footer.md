@@ -1,0 +1,1 @@
+All app information are dummy data and do not reflect any real person(s).
