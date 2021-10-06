@@ -11,10 +11,8 @@ This app was a project I initiated and worked on during my time with a CRM team,
 * Password: 7im3lin3s
 
 ### App Interface
-Main Interface consists of projects:
-
-
+Main Interface consists of a weekly calendar at the top, and projects.
 To view a breakdown of the project tasks, click on the timeline bar:
-
+https://github.com/szchee1/timelines/blob/main/Interface1.png
 
  
