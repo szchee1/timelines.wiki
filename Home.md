@@ -21,9 +21,13 @@ Main Interface consists of a weekly calendar at the top, followed by projects on
 To display a breakdown of the project tasks, click once on the timeline bar to expand or collapse view:
 ![App Interface](https://github.com/szchee1/timelines/blob/main/readme_images/interface_1.png)
 
-Each project entails a list of tasks:
+Each project entails a summary and list of tasks:
+![Project Details](https://github.com/szchee1/timelines/blob/main/readme_images/interface_2.png)
 
+To download a CSV of the task metrics for analysis, navigate to the menu icon on the top left corner of the page:
+![Download Report](https://github.com/szchee1/timelines/blob/main/readme_images/interface_3.png)
 
-To download a CSV of the task metrics for analysis, click:
+Here's a preview of the downloaded Resource Utilization (RU) report:
+![Report Preview](https://github.com/szchee1/timelines/blob/main/readme_images/interface_4.png)
 
 
