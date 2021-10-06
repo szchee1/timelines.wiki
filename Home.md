@@ -5,8 +5,8 @@ This app was initially a project I worked on during my time with a CRM team, but
 
 # How to Navigate the App
 ### Login Credentials
-Username: guest
-Password: 7im3lin3s
+* Username: guest
+* Password: 7im3lin3s
 
 ### App Interface
 Main Interface consists of projects:
