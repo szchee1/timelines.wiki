@@ -1,7 +1,7 @@
 Welcome to the **_timelines_** project wiki!
 
 # Background
-This app was a project I initiated and worked on during my time with a CRM Ops team, but later on was scrapped as the broader marketing department decided to go with a third-party project management app. It was inspired given that
+This web app was a project I initiated and worked on during my time with a CRM Ops team, but later on was scrapped as the broader marketing department decided to go with a third-party project management app. It was inspired given that
 * The Gsheets we were using to track projects was becoming convoluted, messy, and unmanageable. It was challenging to view at-a-glance the latest update.
 * Apart from some basic metrics, the data logged on Gsheets was largely unstructured. It was difficult to make sense of overall operational efforts and decide where to improve or highlight bottlenecks. We needed to gather data in a more consistent format in order to start analysing operational metrics effectively.
 
@@ -12,6 +12,9 @@ This app was a project I initiated and worked on during my time with a CRM Ops t
 * jQuery & vanilla JS
 
 # How to Navigate the App
+### Web App URL
+https://crm-timelines.herokuapp.com/timelines
+
 ### Login Credentials
 * Username: guest
 * Password: 7im3lin3s
