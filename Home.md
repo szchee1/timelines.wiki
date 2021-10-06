@@ -21,4 +21,9 @@ Main Interface consists of a weekly calendar at the top, followed by projects on
 To view a breakdown of the project tasks, click on the timeline bar:
 ![App Interface](https://github.com/szchee1/timelines/blob/main/readme_images/interface_1.png)
 
- 
+Each project entails a list of tasks:
+
+
+To download a CSV of the task metrics for analysis, click:
+
+
