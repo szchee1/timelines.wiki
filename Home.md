@@ -17,7 +17,7 @@ This app was a project I initiated and worked on during my time with a CRM Ops t
 * Password: 7im3lin3s
 
 ### App Interface
-Main Interface consists of a weekly calendar at the top, followed by projects on the page's main body.
+Main interface consists of a weekly calendar at the top, followed by projects on the page's main body.
 To display a breakdown of the project tasks, click once on the timeline bar to expand or collapse view:
 ![App Interface](https://github.com/szchee1/timelines/blob/main/readme_images/interface_1.png)
 
