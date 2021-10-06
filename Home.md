@@ -17,6 +17,4 @@ Main Interface consists of projects:
 To view a breakdown of the project tasks, click on the timeline bar:
 
 
-
-** This app does not reflect the company I w
  
