@@ -1,4 +1,4 @@
-Welcome to the timelines project wiki!
+Welcome to the **_timelines_** project wiki!
 
 # Background
 This app was a project I initiated and worked on during my time with a CRM Ops team, but later on was scrapped as the broader marketing department decided to go with a third-party project management app. It was inspired given that
@@ -24,7 +24,7 @@ To display a breakdown of the project tasks, click once on the timeline bar to e
 Each project entails a summary and list of tasks:
 ![Project Details](https://github.com/szchee1/timelines/blob/main/readme_images/interface_2.png)
 
-To download a CSV of the task metrics for analysis, navigate to the menu icon on the top left corner of the page:
+To download a CSV of the task metrics for analysis, navigate to under the menu icon on the top left corner of the page, and select your report under _**REPORTS**_ section:
 ![Download Report](https://github.com/szchee1/timelines/blob/main/readme_images/interface_3.png)
 
 Here's a preview of the downloaded Resource Utilization (RU) report:
