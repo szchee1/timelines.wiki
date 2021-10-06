@@ -5,6 +5,12 @@ This app was a project I initiated and worked on during my time with a CRM Ops t
 * The Gsheets we were using to track projects was becoming convoluted, messy, and unmanageable. It was challenging to view at-a-glance the latest update.
 * Apart from some basic metrics, the data logged on Gsheets was largely unstructured. It was difficult to make sense of overall operational efforts and decide where to improve or highlight bottlenecks. We needed to gather data in a more consistent format in order to start analysing operational metrics effectively.
 
+# Tech Stack
+* Django
+* HTML
+* CSS
+* jQuery & vanilla JS
+
 # How to Navigate the App
 ### Login Credentials
 * Username: guest
