@@ -27,7 +27,7 @@ Each project entails a summary and list of tasks:
 To download a CSV of the project metrics for analysis, navigate to the menu icon on the top left corner of the page, and select your report under _**REPORTS**_ section:<br>
 ![Download Report](https://github.com/szchee1/timelines/blob/main/readme_images/interface_3.png)
 
-Here's a preview of the downloaded _**Resource Utilization (RU)**_ report:<br>
+Here's a preview of the downloaded _**Resource Utilization (RU)**_ report:<br><br>
 ![Report Preview](https://github.com/szchee1/timelines/blob/main/readme_images/interface_4.png)
 
 
